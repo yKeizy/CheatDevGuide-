@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progetti Pratici - Cheat Dev Pro 2026</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Disclaimer Banner -->
+    <div class="disclaimer-banner">
+        ⚠️ IMPORTANTE: Tutti i contenuti di questo sito sono forniti a scopo EDUCATIVO e di RICERCA SULLA SICUREZZA. Qualsiasi utilizzo delle tecniche descritte su giochi multiplayer online viola i Termini di Servizio e può costituire reato. Gli unici ambienti consentiti sono giochi single-player, server privati o applicazioni create appositamente per il testing. Non ci assumiamo alcuna responsabilità per usi impropri. ⚠️
+    </div>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1><i class="fas fa-code"></i> Cheat Dev Pro 2026</h1>
+            </div>
+            <button class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="percorso.html"><i class="fas fa-road"></i> Percorso</a></li>
+                <li><a href="code-vault/index.html"><i class="fas fa-lock"></i> Code Vault</a></li>
+                <li><a href="tools/index.html"><i class="fas fa-toolbox"></i> Tools</a></li>
+                <li><a href="community/index.html"><i class="fas fa-users"></i> Community</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <button id="theme-toggle-btn">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section">
+            <h1>Progetti Pratici Guidati</h1>
+            <p>Questa sezione contiene una serie di progetti guidati, dal più semplice al più complesso, per mettere in pratica le conoscenze acquisite.</p>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h2><i class="fas fa-tasks"></i> Trainer Esterno per AssaultCube</h2>
+                        <div class="difficulty">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">Crea un trainer esterno per il gioco open-source AssaultCube. Imparerai a trovare indirizzi di memoria e creare un'interfaccia utente per modificare valori come salute e munizioni.</p>
+                        <div class="project-details">
+                            <div class="detail-item">
+                                <i class="fas fa-layer-group"></i>
+                                <span>Concetti: Memory scanning, Pointers</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-tools"></i>
+                                <span>Strumenti: Cheat Engine, Visual Studio</span>
+                            </div>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fas fa-book"></i> Guida Completa</a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> Codice Sorgente</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <h2><i class="fas fa-eye"></i> Semplice ESP con Overlay</h2>
+                        <div class="difficulty">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">Implementa un sistema di ESP (Extra Sensory Perception) che mostra la posizione dei nemici attraverso un overlay grafico. Non richiede lettura diretta della memoria di gioco.</p>
+                        <div class="project-details">
+                            <div class="detail-item">
+                                <i class="fas fa-layer-group"></i>
+                                <span>Concetti: DirectX, Overlay, Rendering</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-tools"></i>
+                                <span>Strumenti: DirectX SDK, Visual Studio</span>
+                            </div>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fas fa-book"></i> Guida Completa</a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> Codice Sorgente</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <h2><i class="fas fa-crosshairs"></i> Aimbot con Smoothing</h2>
+                        <div class="difficulty">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">Sviluppa un aimbot con funzionalità di smoothing per movimenti più naturali. Include rilevamento bersagli e calcolo della linea di vista.</p>
+                        <div class="project-details">
+                            <div class="detail-item">
+                                <i class="fas fa-layer-group"></i>
+                                <span>Concetti: Vectors, Math, Mouse Control</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-tools"></i>
+                                <span>Strumenti: Visual Studio, Math Libraries</span>
+                            </div>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fas fa-book"></i> Guida Completa</a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> Codice Sorgente</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <h2><i class="fas fa-plug"></i> Iniettore DLL con Manual Mapping</h2>
+                        <div class="difficulty">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">Crea un iniettore DLL avanzato che utilizza il metodo del manual mapping per iniettare codice in un processo target in modo stealth.</p>
+                        <div class="project-details">
+                            <div class="detail-item">
+                                <i class="fas fa-layer-group"></i>
+                                <span>Concetti: DLL Injection, PE Format, Manual Mapping</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-tools"></i>
+                                <span>Strumenti: Visual Studio, x64dbg</span>
+                            </div>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fas fa-book"></i> Guida Completa</a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> Codice Sorgente</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <h2><i class="fas fa-shield-alt"></i> Bypass di Anti-Cheat Semplice</h2>
+                        <div class="difficulty">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">Analizza e aggira un sistema di anti-cheat teorico per comprendere come funzionano e come possono essere aggirati (solo a scopo educativo).</p>
+                        <div class="project-details">
+                            <div class="detail-item">
+                                <i class="fas fa-layer-group"></i>
+                                <span>Concetti: Reverse Engineering, Anti-Cheat Analysis</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-tools"></i>
+                                <span>Strumenti: Ghidra, x64dbg, OllyDbg</span>
+                            </div>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fas fa-book"></i> Guida Completa</a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> Codice Sorgente</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-header">
+                        <h2><i class="fas fa-mobile-alt"></i> Hacking su Gioco Mobile</h2>
+                        <div class="difficulty">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-description">Applica le tecniche di reverse engineering a un gioco mobile Android utilizzando strumenti come Frida e APK analysis.</p>
+                        <div class="project-details">
+                            <div class="detail-item">
+                                <i class="fas fa-layer-group"></i>
+                                <span>Concetti: Mobile Security, APK Analysis, Frida</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-tools"></i>
+                                <span>Strumenti: Frida, APK Editor, Android Emulator</span>
+                            </div>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fas fa-book"></i> Guida Completa</a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i> Codice Sorgente</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Link Utili</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="percorso.html">Percorso di Apprendimento</a></li>
+                    <li><a href="code-vault/index.html">Code Vault</a></li>
+                    <li><a href="tools/index.html">Guide agli Strumenti</a></li>
+                    <li><a href="glossary.html">Glossario</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Community</h3>
+                <ul>
+                    <li><a href="community/index.html">Discord</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Note Legali</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Termini di Utilizzo</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="disclaimer-banner">
+            ⚠️ IMPORTANTE: Tutti i contenuti di questo sito sono forniti a scopo EDUCATIVO e di RICERCA SULLA SICUREZZA. Qualsiasi utilizzo delle tecniche descritte su giochi multiplayer online viola i Termini di Servizio e può costituire reato. Gli unici ambienti consentiti sono giochi single-player, server privati o applicazioni create appositamente per il testing. Non ci assumiamo alcuna responsabilità per usi impropri. ⚠️
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Cheat Dev Pro. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

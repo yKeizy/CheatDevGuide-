@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glossario - Cheat Dev Pro 2026</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Disclaimer Banner -->
+    <div class="disclaimer-banner">
+        ⚠️ IMPORTANTE: Tutti i contenuti di questo sito sono forniti a scopo EDUCATIVO e di RICERCA SULLA SICUREZZA. Qualsiasi utilizzo delle tecniche descritte su giochi multiplayer online viola i Termini di Servizio e può costituire reato. Gli unici ambienti consentiti sono giochi single-player, server privati o applicazioni create appositamente per il testing. Non ci assumiamo alcuna responsabilità per usi impropri. ⚠️
+    </div>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1><i class="fas fa-code"></i> Cheat Dev Pro 2026</h1>
+            </div>
+            <button class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="percorso.html"><i class="fas fa-road"></i> Percorso</a></li>
+                <li><a href="code-vault/index.html"><i class="fas fa-lock"></i> Code Vault</a></li>
+                <li><a href="tools/index.html"><i class="fas fa-toolbox"></i> Tools</a></li>
+                <li><a href="community/index.html"><i class="fas fa-users"></i> Community</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <button id="theme-toggle-btn">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section">
+            <h1>Glossario dei Termini Tecnici</h1>
+            <p>Questa pagina contiene la definizione dei termini tecnici utilizzati nel percorso di apprendimento.</p>
+            
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Cerca un termine...">
+                <button id="search-btn"><i class="fas fa-search"></i> Cerca</button>
+            </div>
+            
+            <div class="glossary-list">
+                <div class="glossary-term">
+                    <h3 id="dll-injection">DLL Injection</h3>
+                    <p>Una tecnica di programmazione che permette di inserire codice arbitrario in un processo in esecuzione. La tecnica consiste nell'iniettare una libreria dinamica (DLL) in un altro processo, consentendo al codice della DLL di eseguirsi nello spazio di indirizzamento del processo target.</p>
+                </div>
+                
+                <div class="glossary-term">
+                    <h3 id="hook">Hook</h3>
+                    <p>Una tecnica che permette di intercettare e modificare le chiamate a funzioni di sistema o API. Un hook "aggancia" una funzione specifica e reindirizza l'esecuzione a codice personalizzato prima di richiamare la funzione originale.</p>
+                </div>
+                
+                <div class="glossary-term">
+                    <h3 id="pattern-scanning">Pattern Scanning</h3>
+                    <p>Una tecnica utilizzata per trovare funzioni o strutture dati specifiche in un programma esaminando la sequenza di byte del codice macchina. Si cerca un modello (pattern) specifico di byte che rappresenti una funzione nota.</p>
+                </div>
+                
+                <div class="glossary-term">
+                    <h3 id="pointer">Pointer</h3>
+                    <p>Una variabile che memorizza l'indirizzo di memoria di un'altra variabile. Nei giochi, i puntatori vengono utilizzati per accedere a dati dinamici che cambiano posizione in memoria tra diverse sessioni di gioco.</p>
+                </div>
+                
+                <div class="glossary-term">
+                    <h3 id="offset">Offset</h3>
+                    <p>La distanza in byte da un indirizzo di base. Gli offset vengono utilizzati per calcolare l'indirizzo esatto di una variabile rispetto a un punto di riferimento noto, come un modulo o un altro oggetto in memoria.</p>
+                </div>
+                
+                <div class="glossary-term">
+                    <h3 id="memory-scanning">Memory Scanning</h3>
+                    <p>Il processo di ricerca di valori specifici all'interno della memoria di un processo. Viene comunemente utilizzato per trovare indirizzi di variabili di gioco come salute, munizioni o punteggio.</p>
+                </div>
+                
+                <div class="glossary-term">
+                    <h3 id="anti-cheat">Anti-Cheat</h3>
+                    <p>Software integrato nei giochi per rilevare e prevenire l'uso di programmi di terze parti (cheat) che danno ai giocatori un vantaggio sleale. I sistemi anti-cheat monitorano l'attività del sistema e analizzano il comportamento del giocatore.</p>
+                </div>
+                
+                <div class="glossary-term">
+                    <h3 id="kernel-mode">Kernel Mode</h3>
+                    <p>Uno stato privilegiato di esecuzione in cui il codice ha accesso completo a tutte le risorse del sistema. A differenza dell'User Mode, il Kernel Mode può accedere direttamente all'hardware e alla memoria di altri processi.</p>
+                </div>
+                
+                <div class="glossary-term">
+                    <h3 id="esp">ESP (Extra Sensory Perception)</h3>
+                    <p>Un tipo di cheat che fornisce informazioni nascoste al giocatore, come la posizione di nemici attraverso i muri. Solitamente implementato come overlay grafico che mostra informazioni aggiuntive sullo schermo.</p>
+                </div>
+                
+                <div class="glossary-term">
+                    <h3 id="aimbot">Aimbot</h3>
+                    <p>Un cheat automatico che mira automaticamente ai bersagli per conto del giocatore. Funziona analizzando la posizione dei nemici e muovendo automaticamente il mirino verso di loro.</p>
+                </div>
+                
+                <div class="glossary-term">
+                    <h3 id="process-hollowing">Process Hollowing</h3>
+                    <p>Una tecnica di iniezione avanzata in cui un processo crea un altro processo in stato sospeso, ne sostituisce l'immagine in memoria con codice malevolo e poi riprende l'esecuzione.</p>
+                </div>
+                
+                <div class="glossary-term">
+                    <h3 id="vtable-hooking">VTable Hooking</h3>
+                    <p>Una tecnica di hooking specifica per classi C++ che modifica le vtable (virtual function tables) per redirigere le chiamate a funzioni virtuali a codice personalizzato.</p>
+                </div>
+                
+                <div class="glossary-term">
+                    <h3 id="iat-hooking">IAT Hooking</h3>
+                    <p>Hooking della Import Address Table (IAT), una tecnica che modifica le voci nella tabella degli indirizzi di importazione per redirigere le chiamate a funzioni di libreria a codice personalizzato.</p>
+                </div>
+                
+                <div class="glossary-term">
+                    <h3 id="detour-function">Detour Function</h3>
+                    <p>Una tecnica di modifica del codice in cui si sovrascrive l'inizio di una funzione con un salto (jump) a codice personalizzato, permettendo di eseguire codice proprio prima di richiamare la funzione originale.</p>
+                </div>
+                
+                <div class="glossary-term">
+                    <h3 id="code-cave">Code Cave</h3>
+                    <p>Un'area di memoria non utilizzata in un eseguibile dove è possibile inserire codice personalizzato. Spesso utilizzato per iniettare funzionalità aggiuntive in un programma esistente.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Link Utili</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="percorso.html">Percorso di Apprendimento</a></li>
+                    <li><a href="code-vault/index.html">Code Vault</a></li>
+                    <li><a href="tools/index.html">Guide agli Strumenti</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Community</h3>
+                <ul>
+                    <li><a href="community/index.html">Discord</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Note Legali</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Termini di Utilizzo</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="disclaimer-banner">
+            ⚠️ IMPORTANTE: Tutti i contenuti di questo sito sono forniti a scopo EDUCATIVO e di RICERCA SULLA SICUREZZA. Qualsiasi utilizzo delle tecniche descritte su giochi multiplayer online viola i Termini di Servizio e può costituire reato. Gli unici ambienti consentiti sono giochi single-player, server privati o applicazioni create appositamente per il testing. Non ci assumiamo alcuna responsabilità per usi impropri. ⚠️
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Cheat Dev Pro. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Funzione di ricerca nel glossario
+        document.addEventListener('DOMContentLoaded', function() {
+            const searchInput = document.getElementById('search-input');
+            const searchBtn = document.getElementById('search-btn');
+            const terms = document.querySelectorAll('.glossary-term');
+            
+            function filterTerms() {
+                const searchTerm = searchInput.value.toLowerCase();
+                
+                terms.forEach(term => {
+                    const termText = term.textContent.toLowerCase();
+                    const termTitle = term.querySelector('h3').textContent.toLowerCase();
+                    
+                    if (termText.includes(searchTerm) || termTitle.includes(searchTerm)) {
+                        term.style.display = 'block';
+                    } else {
+                        term.style.display = 'none';
+                    }
+                });
+            }
+            
+            if (searchBtn) {
+                searchBtn.addEventListener('click', filterTerms);
+            }
+            
+            if (searchInput) {
+                searchInput.addEventListener('keyup', function(event) {
+                    if (event.key === 'Enter') {
+                        filterTerms();
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
